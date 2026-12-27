@@ -1,0 +1,8 @@
+1.读取CSV(pd.read_csv)
+基本用法：df = pd.read_csv('filename.csv')
+编码：encoding = 'utf-8'或 encoding = 'gbk'
+若想把第一列当作索引，用index_col = 0
+
+2.读取Excel(pd.read_excel)
+基本用法：df = pd.read_excel('filename.xlsx')
+可以使用sheet_name = 'Sheet1'来指定读取哪一张表
