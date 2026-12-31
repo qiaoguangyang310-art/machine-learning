@@ -1,0 +1,14 @@
+fig.savefig('my_figure.png')
+这句话要写在plt.show()之前，plt.show()在显示图像以后会释放内存并“清空画布”，
+若先show则往往会得到一张纯白色的空图
+
+分辨率控制dpi
+300高清
+600印刷
+
+保存以后的图坐标轴标签被切掉了一半
+解决方法是bbox_inches='tight'
+自动裁剪多余空白，并保证所有文字都在图内
+
+透明背景
+fig.savefig('a.png',transparent=True)
