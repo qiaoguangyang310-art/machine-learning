@@ -22,7 +22,11 @@ KNN算法分类思路
         3.创建模型对象(KNN回归模型)
         4.训练模型
         5.模型预测
+    总结：
+        K值过小,模型容易受到异常值影响,导致模型学到大量的脏数据,导致出现过拟合
+        K值过大,模型容易变得简单,容易发生欠拟合
 '''
+
 #1.导包
 from sklearn.neighbors import KNeighborsRegressor   
 
@@ -31,7 +35,7 @@ x_train = [[0,0,1],[1,1,0],[3,10,10],[4,11,12]]     #训练集的特征
 y_train = [0.1,0.2,0.3,0.4]
 x_test = [[3,11,10]]
 #3.创建模型对象（KNN回归模型）
-estimator = KNeighborsRegressor(n_neighbors=3)
+estimator = KNeighborsRegressor(n_neighbors=2)
 
 #4.训练模型
 estimator.fit(x_train,y_train)
